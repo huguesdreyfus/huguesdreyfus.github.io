@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="fr-FR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Hugues Dreyfus' website about me page">
+    <meta name="keywords" content="Hugues Dreyfus, personal website, CV, portfolio">
+    <meta name="author" content="Hugues Dreyfus">
+
+    <title>Hugues Dreyfus' site</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat">
+    <link rel="stylesheet" href="/back_end/styles.css">
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://kit.fontawesome.com/ec0d48779e.js" crossorigin="anonymous"></script>
+    <script src="/back_end/js_functions.js"></script>
+
+    <script>
+        if (localStorage.getItem("dark_theme") === 1) {
+            $(":root").addClass("dark_mode");
+        }
+    </script>
+
+</head>
+
+<body>
+<header>
+    <!-- Here should be added my header-->
+</header>
+
+<section class="topic">
+    <h2 id="experience" class="topic_title">
+        Expériences
+    </h2>
+
+    <section id="experience_text" class="topic_text">
+
+        <section id="tutoring">
+            <h3 class="organisation">
+                Auto-entrepreneur - Tutorat
+            </h3>
+            <div class="position">
+                Cours de Mathématiques &amp; d'Anglais - Collège et Lycée
+            </div>
+            <div class="position">
+                Cours de Statistiques - Niveau Licence
+            </div>
+            <div class="year">
+                2025-2026
+            </div>
+            <ul class="description">
+                <li>Statut de micro-entreprise</li>
+                <li>Sous-traitance auprès d'une autre entreprise (<i>Cocci Learning</i>) et travail auprès de l'INSA de Lyon</li>
+                <li>Tutorat pour des élèves allant du collège au lycée.</li>
+            </ul>
+        </section>
+
+
+        <section id="insa_as">
+            <div class="group_header">
+                <img class="group_logo" src="/back_end/assets/logo_as.png" alt="Logo AS">
+                <h3 class="organisation">
+                    Association Sportive de l'INSA de Lyon - Comité Directeur
+                </h3>
+                <div class="position">
+                    Vice-président étudiant
+                </div>
+                <div class="year">
+                    2025-2026
+                </div>
+                <div class="position">
+                    Trésorier étudiant
+                </div>
+                <div class="year">
+                    2024-2025
+                </div>
+            </div>
+            <ul class="description">
+                <li>Préparation et suivi annuel du budget de la première AS des grandes écoles de France</li>
+                <li>Supervision et planification d'évènement</li>
+                <li>Supervisoin et examen des demandes de subventions entrantes et sortantes</li>
+                <li>Supervision et développement de solutions informatiques</li>
+                <li>Représentation auprès de la Ligue régionale de Sport Universitaire (<i>LAURASU</i>)</li>
+            </ul>
+        </section>
+
+        <section id="insa_abil">
+            <div class="group_header">
+                <img class="group_logo" src="/back_end/assets/logo_abil.png" alt="Logo ABIL">
+                <h3 class="organisation">
+                    Association BiotechBioinfo de l'INSA de Lyon - ABIL
+                </h3>
+                <div class="position">
+                    Secrétaire général
+                </div>
+                <div class="position">
+                    Co-responsable du Club Entreprise
+                </div>
+                <div class="position">
+                    Personne contact pour la prévention des risques liés à l'alcool &amp; aux VSS
+                </div>
+                <div class="year">
+                    2025-2026
+                </div>
+            </div>
+            <ul class="description">
+                <li>Organisation des évènements d'intégration</li>
+                <li>Supervision du tutorat au sein du département</li>
+                <li>Organisation du forum des entreprises du département (RBS)</li>
+            </ul>
+        </section>
+
+        <section id="insa_afil">
+            <div class="group_header">
+                <img class="group_logo" src="/back_end/assets/logo_afil.jpg" alt="Logo AFIL">
+                <h3 class="organisation">
+                    Association fédérative des Familles de l'INSA  de Lyon - AFIL
+                </h3>
+                <div class="position">
+                    Co-fondateur
+                </div>
+                <div class="position">
+                    Secrétaire général
+                </div>
+                <div class="year">
+                    2024-2025
+                </div>
+            </div>
+            <ul class="description">
+                <li>Organisation et logistique des soirées d'intégration en plein air pour plus de 1300 étudiants</li>
+                <li>Mise en place et suivi à l'année du système de parrainage pour plus de 800 primo-entrant·es</li>
+                <li>Rédaction des statuts et du règlement intérieur de l'association en accord avec la jurisprudence</li>
+            </ul>
+        </section>
+
+        <section id="incidanse">
+            <div class="group_header">
+                <img class="group_logo" src="/back_end/assets/logo_incidanse.jpg" alt="Logo InciDanse">
+                <h3 class="organisation">
+                    Inci<i>Danse</i> - Compagnie de Danse Contemporaine
+                </h3>
+                <div class="position">
+                    Trésorier
+                </div>
+                <div class="year">
+                    2023-2025
+                </div>
+            <ul class="description">
+                <li>Gestion et suivi du budget d'une troupe semi-professionnelle de plus de 20 danseuses et danseurs</li>
+                <li>Rédaction des dossiers de subvention et gestion des opération de levée de fonds</li>
+                <li>Logistique et organisation de plusieurs représentations annuelles, notamment au festival professionnel <a href="https://festivalclunydanse.com/">Cluny Danse</a></li>
+            </ul>
+        </section>
+
+        <section id="work_fo">
+            <div class="group_header">
+                <img class="group_logo" src="/back_end/assets/logo_fredeville.png" alt="Logo Fredeville">
+                <h3 class="organisation">
+                    Frédeville Organisation
+                </h3>
+                <div class="position">
+                    Serveur
+                </div>
+                <div class="year">
+                    2022-2026
+                </div>
+            </div>
+            <ul class="description">
+                <li>Employment on an on-call basis at high-end weddings and receptions</li>
+                <li>In-room customer service, set-up and clearing away</li>
+                <li>Assist with the preparation and presentation of meals</li>
+            </ul>
+        </section>
+
+        <section id="work_sms">
+            <div class="group_header">
+                <img class="group_logo" src="/back_end/assets/logo_sms.jpg" alt="SMS Logo">
+                <h3 class="organisation">
+                    SM Selbstklebetechnik GmbH &amp; Co. KG
+                </h3>
+                <div class="position">
+                    Production worker
+                </div>
+                <div class="year">
+                    2023
+                </div>
+            </div>
+            <ul class="description">
+                <li>Internship in Munich in an auto-adhesive factory</li>
+                <li>Work in Production as a machine operator (mainly lasers and plotters) and in the quality department</li>
+                <li>Opportunity to work in a German-speaking environment</li>
+                <li>Observation report on the management structure and economic environment of the company</li>
+            </ul>
+        </section>
+
+    </section>
+</section>
+
+<hr>
+<section class="topic">
+    <h2 id="education" class="topic_title">
+        Education
+    </h2>
+
+    <section id="education_text" class="topic_text">
+        <section id="its">
+            <div class="group_header">
+                <img class="group_logo" src="/back_end/assets/logo_its.png" alt="ITS Logo">
+                <h3 class="organisation">
+                    Technological Institute Sepuluh Nopember of Surabaya, Exchange Semester - Biology &amp; Informatics Departments
+                </h3>
+                <div class="year">
+                    2026-2027
+                </div>
+            </div>
+            <ul class="description">
+                <li>Exchange semester in Surabaya as part of my INSA Lyon curriculum</li>
+                <li>Specialisation in marine ecology and web programming</li>
+                <li>Intensive Bahasa Indonesia extracurricular course</li>
+                <li>Perisai diri (Javanese martial art) extracurricular course</li>
+            </ul>
+        </section>
+
+        <section id="insa_btbi">
+            <div class="group_header">
+                <img class="group_logo" src="/back_end/assets/logo_insa.jpg" alt="INSA Lyon Logo">
+                <h3 class="organisation">
+                    INSA Lyon, Engineering Degree - Biotechnologies &amp; Bioinformatic Department
+                </h3>
+                <div class="year">
+                    2024-2028
+                </div>
+            </div>
+            <ul class="description">
+                <li>Specialisation in Bioinformatics &amp; Modelling</li>
+                <li>Different research projects as part of my curriculum (see <a href="/portfolio.html#research">portfolio</a>)</li>
+                <li>German and Japanese classes</li>
+                <li>Elected student representative to the Department Council</li>
+            </ul>
+        </section>
+
+        <section id="insa_fimi">
+            <div class="group_header">
+                <img class="group_logo" src="/back_end/assets/logo_insa.jpg" alt="INSA Lyon Logo">
+                <h3 class="organisation">
+                    INSA Lyon, Preparatory Class - Bilingual section
+                </h3>
+                <div class="year">
+                    2022-2024
+                </div>
+            </div>
+            <ul class="description">
+                <li>Classes in English</li>
+                <li>Japanese classes</li>
+                <li>Elected student representative to the Sustainable Development Council</li>
+                <li>Elected student representative to the Studies Council</li>
+            </ul>
+        </section>
+
+        <section id="high_school">
+            <div class="group_header">
+                <img class="group_logo" src="/back_end/assets/logo_saintjean23_crop.png" alt="Ste Ursule Logo">
+                <h3 class="organisation">
+                    Lycée Sainte Ursule, Tours - Baccalaureate with honours
+                </h3>
+                <div class="year">
+                    2019-2022
+                </div>
+            <ul class="description">
+                <li>Mathematics and Physics-Chemistry majors</li>
+                <li>Humanities, Literature, and Philosophy minor</li>
+                <li>European Section: English</li>
+                <li>German and Japanese classes</li>
+                <li>Optional courses: AP Mathematics, Music, and Laboratory Science</li>
+            </ul>
+        </section>
+    </section>
+</section>
+<hr>
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
