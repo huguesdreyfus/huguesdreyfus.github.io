@@ -2,31 +2,13 @@
 <html lang="en-GB">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Hugues Dreyfus' website about me page">
-    <meta name="keywords" content="Hugues Dreyfus, personal website, CV, portfolio">
-    <meta name="author" content="Hugues Dreyfus">
-
-    <title>Hugues Dreyfus' site</title>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat">
-    <link rel="stylesheet" href="/back_end/styles.css">
-
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
-    <script src="https://kit.fontawesome.com/ec0d48779e.js" crossorigin="anonymous"></script>
-    <script src="/back_end/js_functions.js"></script>
-
-    <script>
-        if (localStorage.getItem("dark_theme") === 1) {
-            $(":root").addClass("dark_mode");
-        }
-    </script>
-
+    <?php $desc = "about me page" ?>
+    <?php include __DIR__ . '/back_end/head.php'; ?>
 </head>
 
 <body>
 <header>
-    <!-- Here should be added my header-->
+    <?php include __DIR__ . '/back_end/navbar.php'; ?>
 </header>
 
 <section class="topic">
@@ -59,7 +41,7 @@
 
         <section id="insa_as">
             <div class="group_header">
-                <img class="group_logo" src="/back_end/assets/logo_as.png" alt="AS Logo">
+                <img class="group_logo" src="back_end/assets/logo_as.png" alt="AS Logo">
                 <h3 class="organisation">
                     INSA Lyon AS - Sports Association Board
                 </h3>
@@ -87,7 +69,7 @@
 
         <section id="insa_abil">
             <div class="group_header">
-                <img class="group_logo" src="/back_end/assets/logo_abil.png" alt="ABIL Logo">
+                <img class="group_logo" src="back_end/assets/logo_abil.png" alt="ABIL Logo">
                 <h3 class="organisation">
                     INSA Lyon ABIL - BiotechBioinfo Students Association
                 </h3>
@@ -113,7 +95,7 @@
 
         <section id="insa_afil">
             <div class="group_header">
-                <img class="group_logo" src="/back_end/assets/logo_afil.jpg" alt="AFIL Logo">
+                <img class="group_logo" src="back_end/assets/logo_afil.jpg" alt="AFIL Logo">
                 <h3 class="organisation">
                     INSA Lyon AFIL - INSA Families federal Association
                 </h3>
@@ -136,7 +118,7 @@
 
         <section id="incidanse">
             <div class="group_header">
-                <img class="group_logo" src="/back_end/assets/logo_incidanse.jpg" alt="InciDanse Logo">
+                <img class="group_logo" src="back_end/assets/logo_incidanse.jpg" alt="InciDanse Logo">
                 <h3 class="organisation">
                     Inci<i>Danse</i> - Contemporary Dance Company
                 </h3>
@@ -155,7 +137,7 @@
 
         <section id="work_fo">
             <div class="group_header">
-                <img class="group_logo" src="/back_end/assets/logo_fredeville.png" alt="Fredeville Logo">
+                <img class="group_logo" src="back_end/assets/logo_fredeville.png" alt="Fredeville Logo">
                 <h3 class="organisation">
                     Frédeville Organisation
                 </h3>
@@ -175,7 +157,7 @@
 
         <section id="work_sms">
             <div class="group_header">
-                <img class="group_logo" src="/back_end/assets/logo_sms.jpg" alt="SMS Logo">
+                <img class="group_logo" src="back_end/assets/logo_sms.jpg" alt="SMS Logo">
                 <h3 class="organisation">
                     SM Selbstklebetechnik GmbH &amp; Co. KG
                 </h3>
@@ -206,7 +188,7 @@
     <section id="education_text" class="topic_text">
         <section id="its">
             <div class="group_header">
-                <img class="group_logo" src="/back_end/assets/logo_its.png" alt="ITS Logo">
+                <img class="group_logo" src="back_end/assets/logo_its.png" alt="ITS Logo">
                 <h3 class="organisation">
                     Technological Institute Sepuluh Nopember of Surabaya, Exchange Semester - Biology &amp; Informatics Departments
                 </h3>
@@ -224,7 +206,7 @@
 
         <section id="insa_btbi">
             <div class="group_header">
-                <img class="group_logo" src="/back_end/assets/logo_insa.jpg" alt="INSA Lyon Logo">
+                <img class="group_logo" src="back_end/assets/logo_insa.jpg" alt="INSA Lyon Logo">
                 <h3 class="organisation">
                     INSA Lyon, Engineering Degree - Biotechnologies &amp; Bioinformatic Department
                 </h3>
@@ -242,7 +224,7 @@
 
         <section id="insa_fimi">
             <div class="group_header">
-                <img class="group_logo" src="/back_end/assets/logo_insa.jpg" alt="INSA Lyon Logo">
+                <img class="group_logo" src="back_end/assets/logo_insa.jpg" alt="INSA Lyon Logo">
                 <h3 class="organisation">
                     INSA Lyon, Preparatory Class - Bilingual section
                 </h3>
@@ -260,7 +242,7 @@
 
         <section id="high_school">
             <div class="group_header">
-                <img class="group_logo" src="/back_end/assets/logo_saintjean23_crop.png" alt="Ste Ursule Logo">
+                <img class="group_logo" src="back_end/assets/logo_saintjean23_crop.png" alt="Ste Ursule Logo">
                 <h3 class="organisation">
                     Lycée Sainte Ursule, Tours - Baccalaureate with honours
                 </h3>

@@ -2,31 +2,13 @@
 <html lang="en-GB">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Hugues Dreyfus' website portfolio">
-    <meta name="keywords" content="Hugues Dreyfus, personal website, CV, portfolio">
-    <meta name="author" content="Hugues Dreyfus">
-
-    <title>Hugues Dreyfus' site</title>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat">
-    <link rel="stylesheet" href="../back_end/styles.css">
-
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
-    <script src="https://kit.fontawesome.com/ec0d48779e.js" crossorigin="anonymous"></script>
-    <script src="/back_end/js_functions.js"></script>
-
-    <script>
-        if (localStorage.getItem("dark_theme") === 1) {
-            $(":root").addClass("dark_mode");
-        }
-    </script>
-    
+    <?php $desc = "portfolio" ?>
+    <?php include __DIR__ . '/back_end/head.php'; ?>  
 </head>
 
 <body>
 <header>
-    <!-- Here should be added my header-->
+    <?php include __DIR__ . '/back_end/navbar.php'; ?>
 </header>
 
 <section class="topic">
@@ -37,8 +19,8 @@
     <section id="academic_text" class="topic_text">
 
         <section class="text_image_group topic_text" id="transcripto_poster">
-            <a class="group_link" href="/back_end/assets/project_transcripto.pdf" title="See PDF" target="_blank">
-                <img class="group_image" src="/back_end/assets/project_transcripto.png" alt="Vulgarisation poster">
+            <a class="group_link" href="back_end/assets/project_transcripto.pdf" title="See PDF" target="_blank">
+                <img class="group_image" src="back_end/assets/project_transcripto.png" alt="Vulgarisation poster">
             </a>
             <div class="group_text">
                 <h3 class="project">
@@ -60,8 +42,8 @@
 
 
         <section class="text_image_group topic_text" id="biomath4">
-            <a class="group_link" href="/back_end/assets/project_biomath4.html" title="See Notebook" target="_blank">
-                <img class="group_image" src="/back_end/assets/project_biomath4.png" alt="Front page of the project">
+            <a class="group_link" href="back_end/assets/project_biomath4.html" title="See Notebook" target="_blank">
+                <img class="group_image" src="back_end/assets/project_biomath4.png" alt="Front page of the project">
             </a>
             <div class="group_text">
                 <h3 class="project">
@@ -86,8 +68,8 @@
 
 
         <section class="text_image_group topic_text" id="bio_cell">
-            <a class="group_link" href="/back_end/assets/project_bio_cell.pdf" title="See PDF" target="_blank">
-                <img class="group_image" src="/back_end/assets/project_bio_cell.png" alt="Research poster">
+            <a class="group_link" href="back_end/assets/project_bio_cell.pdf" title="See PDF" target="_blank">
+                <img class="group_image" src="back_end/assets/project_bio_cell.png" alt="Research poster">
             </a>
             <div class="group_text">
                 <h3 class="project">
@@ -107,8 +89,8 @@
         </section>
 
         <section class="text_image_group topic_text" id="fisheries">
-            <a class="group_link" href="/back_end/assets/project_fisheries_article.pdf" title="See Article" target="_blank">
-                <img class="group_image" src="/back_end/assets/project_fisheries_article.png" alt="Article front page">
+            <a class="group_link" href="back_end/assets/project_fisheries_article.pdf" title="See Article" target="_blank">
+                <img class="group_image" src="back_end/assets/project_fisheries_article.png" alt="Article front page">
             </a>
             <div class="group_text">
                 <h3 class="project">
@@ -125,7 +107,7 @@
                     This class had an important social studies component as well, which brought us to write a journalistic article on the matter of the social-ecological necessary transition within the fishing industry.
                     We conducted several interviews, of leading researchers and fishing industrialists alike; all my gratitude to Pr. Ali Moussaoui and Capt. Abdellah Ouijjane for their time and insights.
                     <br><br>
-                    The interactive notebook is available to download <a href="/back_end/assets/project_fisheries.ipynb">here</a>.
+                    The interactive notebook is available to download <a href="back_end/assets/project_fisheries.ipynb">here</a>.
                 </div>
             </div>
         </section>
