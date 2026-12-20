@@ -2,13 +2,31 @@
 <html lang="en-GB">
 
 <head>
-    <?php $desc = "main page" ?>
-    <?php include __DIR__ . '/back_end/head.php'; ?>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Hugues Dreyfus' website main page">
+    <meta name="keywords" content="Hugues Dreyfus, personal website, CV, portfolio">
+    <meta name="author" content="Hugues Dreyfus">
+
+    <title>Hugues Dreyfus' site</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat">
+    <link rel="stylesheet" href="/back_end/styles.css">
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://kit.fontawesome.com/ec0d48779e.js" crossorigin="anonymous"></script>
+    <script src="/back_end/js_functions.js"></script>
+
+    <script>
+        if (localStorage.getItem("dark_theme") === 1) {
+            $(":root").addClass("dark_mode");
+        }
+    </script>
+
 </head>
 
 <body>
 <header>
-    <?php include __DIR__ . '/back_end/navbar.php'; ?>
+    <!-- Here should be added my header-->
 </header>
 
 <section id="intro" class="topic">
