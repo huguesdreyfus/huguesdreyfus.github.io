@@ -2,8 +2,8 @@
 <html lang="en-GB">
 
 <head>
+    <?php $desc = "main page" ?>
     <?php include __DIR__ . '/back_end/head.php'; ?>
-    <meta name="description" content="Hugues Dreyfus' website main page">
 </head>
 
 <body>
